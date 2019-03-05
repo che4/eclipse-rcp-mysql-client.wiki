@@ -1,1 +1,1 @@
-Welcome to the eclipse-rcp-mysql-client wiki!
+[How to build and run](How-to-build-and-run)
